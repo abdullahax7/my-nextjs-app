@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/outmkdir app
+mkdir public
+move page.tsx app\
+move layout.tsx app\
+move globals.css app\
+move logo.webp public\
+move bg.png public\
+
+aaaaaaaaaaaaaaaaaaaaaa/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── public/
+│   ├── bg.png
+│   └── logo.webp
+├── .gitignore
+├── package.json
+└── tsconfig.json
+.vercel
+.env*.local
